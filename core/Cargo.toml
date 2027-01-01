@@ -1,0 +1,16 @@
+# Copyright (c) 2027 Bolle - https://github.com/Bolle1987
+[package]
+name = "bdiff-core"
+version = "0.99.0"
+edition = "2021"
+description = "Line-by-line text comparison core of bdiff"
+license = "GPL-3.0-only"
+publish = false
+
+[lib]
+name = "bdiff_core"
+path = "src/lib.rs"
+
+[dependencies]
+caseless = "0.2"
+similar = "3.3"
